@@ -1,0 +1,196 @@
+.wrapper{margin: 0 auto;}
+.topbar{background-color: rgb(18, 22, 25);display: flex;width: 100%;}
+.img1{background: rgb(18, 22, 25);width: 120px;}
+.list1{list-style: none;display: flex;margin-left: 207px;}
+.txt1{padding-right: 91px;background:rgb(18, 22, 25) ;color: white;}
+.divdev1{width: 20%;float: left;background-color: rgb(18, 22, 25);}
+.divdev2{display: flex;width: 80%;float: right;background-color: rgb(18, 22, 25);height: 72px;}
+.txt1:hover{text-decoration: underline;color: rgb(193, 153, 118);}
+.button1{border-radius:40%;background-color:rgb(193, 153, 118) ;width: 215px;}
+.button1:hover{color: rgb(193, 153, 118);background-color: white;}
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none}
+
+/* Slideshow container */
+.slideshow-container {
+  
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;}
+  /* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 1900px;
+  text-align: center;
+}
+
+
+
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+.slideshow1 {
+  width: 100%;
+  height: 600px; /* Adjust this */
+  overflow: hidden; /* Hides any image overflow */
+  position: relative;
+}
+.mySlides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Crops nicely instead of squishing */
+}
+.divdev3{text-align: center;}
+.divdev4{display: flex;margin-left: 133px;margin-right: 133px;margin-top: 60px;}
+.img2{width: 299px;border-radius: 20px;margin-right: 20px;height: 355px;position: relative;}
+.divdev5{display: flex;margin-left: 133px;margin-right: 133px;margin-top: 60px;}
+.divdev6{height: 355px;background:rgba(193, 153, 118, 0.671);width: 299px;position: absolute;border-radius: 20px;z-index: -1;color: white;}
+.overlayprop1{display: flex;}
+.img2:hover{z-index: -1;}
+.img2:hover .devdev6{z-index: 1;}
+.button2{border: transparent;background-color: white;border-radius: 10%;height: 50px;width: 160px;}
+.txt2{color:rgb(193, 153, 118);margin-top: 100px;}
+.divdev7{width: 100%;height: 200px;background-color: black;display: flex;color: white;text-align: center;margin-top: 165px;}
+.split1{background-color: rgb(193, 153, 118);width: 250px;height: 350px;margin-top: -115px;margin-left: 100px;}
+.split2{background-color: rgb(193, 153, 118);width: 250px;height: 350px;margin-left:40px;margin-top: -115px;margin-left: 100px;}
+.img14{width: 150px;margin-left: -25px;}
+.img15{width: 150px;}
+.img3{margin-right: 81px;}
+.divdev8{margin-top: 200px;text-align: center;color:rgb(193, 153, 118);}
+.divdev9{display: flex;}
+.img4{width: 210px;}
+.shell1{border: 2px solid black;margin-right: 50px;margin-left: 390px; ;}
+.divdev10{display: flex;position: absolute;margin-top:25px}
+.divdev11{}
+.divdev13 {background-image:url(star.png); width: 15px; height: 15px; background-size: cover;margin-left: 144px;}
+.divdev13:hover {background-image:url(star2.png ); width: 15px; height: 15px; background-size: cover;}
+.divdev14 {background-image:url(HEART.png); width: 15px; height: 15px; background-size: cover;margin-left: 2px;}
+.divdev14:hover {background-image:url(heart2.png ); width: 15px; height: 15px; background-size: cover;}
+.divdev15 {background-image:url(CART.png); width: 15px; height: 15px; background-size: cover;margin-left: 2px;}
+.divdev15:hover {background-image:url(cart2.png); width: 15px; height: 15px; background-size: cover;}
+.divdev16 {background-image:url(share.png); width: 15px; height: 15px; background-size: cover;margin-left: 2px;}
+.divdev16:hover {background-image:url(share2.png); width: 15px; height: 15px; background-size: cover;}
+.txt3{position: relative;float: left;}
+.txt4{margin-top: 70px;}
+.txt5{float: left;margin-top: 25px;position: absolute;}
+.button3{background-color:rgb(193, 153, 118) ;border: none;border-radius: 5%;color: white;margin-top: 30px;height: 30px;width: 75px;}
+.img5{float: left;position: relative;}
+.shell2{border: 2px solid black;margin-right: 50px;}
+.button3:hover{color:rgb(193, 153, 118) ;background-color: white;border: 2px solid black ;}
+.divdev17{width: 100%;display: flex;}
+.divdev18{width: 65%;background-color: black;color: white;}
+.divdev19{width: 50%;background-color:rgb(193, 153, 118) ;height: 536px;}
+.txt6{font-size: small;margin: 100px;}
+.txt7{margin-top: 100px;margin-left: 40px;}
+.divdev20{color:rgb(193, 153, 118) ;text-align: center;}
+.divdev21{display: flex;}
+.img6{border-radius: 51px;height: 100px;margin: 50px;position: relative;}
+.img7{width:50px;height: 20px;}
+.divdev22{margin-left: 248px;margin-right: 50px;box-shadow:4px 4px 10px rgba(0, 0, 0, 0.3);border-radius: 10%;width: 322px;}
+.divdev23{margin-right: 50px;box-shadow:4px 4px 10px rgba(0, 0, 0, 0.3);border-radius: 10%;width: 322px;}
+.divdev24{margin-right: 50px;box-shadow:4px 4px 10px rgba(0, 0, 0, 0.3);border-radius: 10%;width: 322px;}
+.divdev25{text-align: center;}
+.img8{width: 70px;margin-left: 45px;position: absolute;}
+.img9{width: 500px ;}
+.divdev27{width: 50%;float: right;}
+.divdev28{width: 50%;float: left;margin-right:100px;}
+.divdev29{border: 4px solid black;margin: 60px;display: flex;}
+.txt8{position: absolute;width: 685px;}
+.button4{background-color: black;color: white;position: relative;height: 55px;width: 193px;border-radius: 8%; }
+.txt10{}
+.divdev30{}
+.divdev31{margin-top:315px;margin-left: 700px ;position:absolute;}
+.divdev32{margin-top:315px;margin-left: 1000px ;position:absolute;}
+.button5{background-color: rgb(193, 153, 118);color: white;position: relative;height: 55px;width: 193px;border-radius: 8%;}
+.button6{background-color: rgb(193, 153, 118);color: white;position: relative;height: 55px;width: 193px;border-radius: 8%;}
+.footer{background-color: rgb(18, 22, 25);color: white;}
+.divdev33{width: 100%;display: flex;}
+.divdev34{width: 30%;padding: 77px;}
+.txt11{color: rgb(115, 95, 77);}
+.img11{width: 77px;}
+.divdev35{width: 70%;}
+.divdev36{display: flex;}
+.txt12{padding-right: 100px;color: rgb(115, 95, 77);margin-top: 100px;}
+.txt13{padding-right: 100px;color: rgb(115, 95, 77);}
+.list2{list-style:none;margin-left: -135px;}
+.txt14{padding-top: 20px;}
+.list3{list-style:none;margin-left: -140px;}
+.txt15{display: flex;margin-left: 63px}
+.img12{width: 35px;height: 35px;margin-top: 25px;}
+.txt16{display: flex;margin-left: 94px  }
+.txt17{color: rgb(115, 95, 77);margin-top: 100px;}
+.divdev37{padding-left: 370px;margin-top: 100px;}
+.divdev38{padding-left: 20px;margin-top: 24px;}
+.line{border: none;height: 10px;background-color: white;}
+.img13{float: left;}
+.divdev39{background-color: rgb(18, 22, 25);width: 100%;height: 135px;}
+.txt18{text-align: center;margin-right: 155px;}
+.button4:hover{color:black ;background-color: white;cursor: pointer;}
+.button5:hover{color: rgb(115, 95, 77);background-color: white;cursor: pointer;}
+.button6:hover{color: rgb(115, 95, 77);background-color: white;cursor: pointer;}
+.txt14:hover{font-size: large;}
+.txt15:hover{font-size: large;}
+.txt16:hover{font-size: large;}
+.txt13:hover + .list2{font-size: large;}
+.txt12:hover + .list3{font-size: large;}
+.txt17:hover + .list3{font-size: large;}
